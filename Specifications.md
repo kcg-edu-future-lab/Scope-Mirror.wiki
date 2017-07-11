@@ -25,4 +25,4 @@
   - 割り込みが可能
 
 ### System Requirements
-- Windows and Mac
+- Windows and macOS
