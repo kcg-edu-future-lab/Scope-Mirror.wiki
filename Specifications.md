@@ -23,3 +23,6 @@
 機能
 - 同時に複数の人が共有できる
   - 割り込みが可能
+
+### System Requirements
+- Windows and Mac
