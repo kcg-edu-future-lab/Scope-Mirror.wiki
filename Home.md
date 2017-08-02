@@ -1,1 +1,1 @@
-Welcome to the Scope-Mirror wiki!
+- [Problems](Problems)
