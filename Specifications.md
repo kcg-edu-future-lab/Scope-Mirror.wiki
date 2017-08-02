@@ -26,3 +26,8 @@
 
 ### System Requirements
 - Windows and macOS
+
+### Constraints
+- スクリーンショットをネットワークで共有すると、品質が下がる
+  - フレームレートが低い
+  - ストリーミング配信にすればよい？
