@@ -1,1 +1,3 @@
 - [Problems](Problems)
+- [Specifications](Specifications)
+- [Effective Scenario](Effective-Scenario)
